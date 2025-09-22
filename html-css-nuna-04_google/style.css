@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 52px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.headerLink {
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+    font-size: 16px;
+}
+
+.main-container {
+    width: 100%;
+}
+
+.mainLogo {
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    margin-bottom: 40px;
+}
+
+.mainLogoPng {
+    width: 272px;
+}
+
+.mainSearch {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.mainSearch-inputBox {
+    width: 666px;
+    height: 50px;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+}
+
+.micIcon, .searchIcon {
+    font-size: 24px;
+}
+
+.main-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btn {
+    width: 128px;
+    height: 36px;
+    border: none;
+    background-color: #f8f9fa;
+}
+
+.btn01 {
+    margin-right: 12px;
+}
+
+.main-lang {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+.main-lang > a {
+    margin-right: 2px;
+    margin-left: 10px;
+}
+
+.bottom-area {
+    background-color: #f8f9fa;
+    width: 100%;
+    position: absolute;
+    bottom: 0px;
+}
+
+.line-01 {
+    border-bottom: 1px solid black;
+}
+
+.line-02 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-line {
+    height: 48px; 
+    margin-right: 40px;
+    margin-left: 40px;
+    align-items: center;
+}
+
+.bottom-line-02 {
+    text-decoration: none;
+}
